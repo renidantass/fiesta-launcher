@@ -1,0 +1,40 @@
+# Ambiente e arquivos privados
+.DS_Store
+.idea/
+.vscode/
+.sdk/
+.local/
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+local.properties
+__pycache__/
+*.pyc
+.venv/
+*.log
+
+# Saídas e dados do mapa gerados localmente
+/build/
+*.apk
+*.idsig
+*.class
+*.dex
+/offline/*.osm.pbf
+/offline/*.bin*
+/offline/cidades.tsv
+/offline/areas.py
+
+# Histórico, protótipos, backups da central e laboratório local
+/archive/
+/capturas/
+/mockups/
+/recuperacao/
+/simulador/
+/diag/
+/tests/AmostraTest.java
+/tests/FiltroTest.java
+/tests/TrilhaTest.java
